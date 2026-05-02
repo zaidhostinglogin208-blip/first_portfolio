@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjir Sareng | Portfolio</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --bg: #0f172a;
+            --glass: rgba(255, 255, 255, 0.05);
+            --text: #f8fafc;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body {
+            background: var(--bg);
+            color: var(--text);
+            background: radial-gradient(circle at top right, #1e1b4b, #0f172a);
+            min-height: 100vh;
+        }
+        .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            border: 1px solid rgba(255,255,255,0.1);
+            margin-bottom: 40px;
+        }
+        .profile-img {
+            width: 150px; height: 150px;
+            border-radius: 50%; object-fit: cover;
+            border: 4px solid var(--primary);
+            box-shadow: 0 0 20px rgba(99, 102, 241, 0.5);
+            margin-bottom: 20px;
+        }
+        h1 { font-size: 2.5rem; margin-bottom: 10px; background: linear-gradient(to right, #818cf8, #c084fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .contact-info { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; color: #94a3b8; font-size: 0.9rem; }
+        .contact-info span { display: flex; align-items: center; gap: 5px; }
+        section { margin-bottom: 40px; }
+        h2 { font-size: 1.4rem; margin-bottom: 20px; display: flex; align-items: center; gap: 10px; color: #e2e8f0; }
+        h2 i { color: var(--primary); }
+        .card { background: var(--glass); padding: 25px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-size: 0.9rem; color: #94a3b8; }
+        input, textarea {
+            width: 100%; padding: 12px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 10px; color: white; outline: none;
+        }
+        .submit-btn {
+            width: 100%; padding: 12px; background: var(--primary);
+            color: white; border: none; border-radius: 10px;
+            font-weight: bold; cursor: pointer; transition: 0.3s;
+        }
+        .edu-table { width: 100%; border-collapse: collapse; color: #cbd5e1; }
+        .edu-table td, .edu-table th { padding: 12px; border-bottom: 1px solid rgba(255,255,255,0.05); text-align: left; }
+        .skills-grid { display: flex; flex-wrap: wrap; gap: 10px; }
+        .skill-tag { background: rgba(99, 102, 241, 0.1); padding: 8px 15px; border-radius: 8px; font-size: 0.85rem; border: 1px solid rgba(99, 102, 241, 0.2); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="photo.jpg" alt="Sanjir Sareng" class="profile-img">
+        <h1>SANJIR SARENG</h1>
+        <div class="contact-info">
+            <span><i class="material-icons-outlined">place</i> Sankrail, Howrah, WB</span>
+            <span><i class="material-icons-outlined">phone</i> +91 9831016318</span>
+            <span><i class="material-icons-outlined">mail</i> sanjirsareng@gmail.com</span>
+        </div>
+    </header>
+
+    <section>
+        <h2><i class="material-icons-outlined">description</i> Career Objective</h2>
+        <div class="card"><p>Detail-oriented and reliable Data Entry professional with strong typing skills and high accuracy. Seeking a data entry position to contribute to organizational success.</p></div>
+    </section>
+
+    <section>
+        <h2><i class="material-icons-outlined">school</i> Education</h2>
+        <div class="card" style="overflow-x: auto;">
+            <table class="edu-table">
+                <thead>
+                    <tr><th>Course</th><th>Score</th><th>Year</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>10th (WBBSE)</td><td>50%+</td><td>2024</td></tr>
+                    <tr><td>12th (WBBSE)</td><td>Soon</td><td>2026</td></tr>
+                    <tr><td>DSA (Diploma)</td><td>90%+</td><td>2025</td></tr>
+                    <tr><td>PHP</td><td>90%+</td><td>2025</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section>
+        <h2><i class="material-icons-outlined">bolt</i> Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-tag">MS Excel (Adv)</div>
+            <div class="skill-tag">HTML5 / CSS3</div>
+            <div class="skill-tag">JavaScript</div>
+            <div class="skill-tag">PHP</div>
+            <div class="skill-tag">C# / C++</div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2><i class="material-icons-outlined">call</i> Request a Call</h2>
+        <div class="card">
+            <form name="submit-to-google-sheet">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" name="Full Name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" name="Phone Number" placeholder="Contact Number" required>
+                </div>
+                <div class="form-group">
+                    <label>Message/Description</label>
+                    <textarea name="Description" rows="4" placeholder="How can I help you?"></textarea>
+                </div>
+                <button type="submit" class="submit-btn" id="submitBtn">SEND REQUEST</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="text-align: center; color: #475569; font-size: 0.8rem; margin-top: 40px;">
+        <p>© 2026 <b>SANJIR SARENG</b> | All Rights Reserved</p> 
+        <p>Designed & Developed by <b>ZAID_CODIO</b></p>
+    </footer>
+</div>
+
+<script>
+    // Aapka naya wala URL maine yahan laga diya hai
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbyx6ytrvwm41xggHeGQAOmrGpb5FG6WZO_Ty6Y2zKYTm2PKpBHTcaPvFSTd6NFpth1p/exec';
+    const form = document.forms['submit-to-google-sheet'];
+    const btn = document.getElementById('submitBtn');
+
+    form.addEventListener('submit', e => {
+        e.preventDefault();
+        btn.innerHTML = "Sending...";
+        btn.disabled = true;
+
+        fetch(scriptURL, { 
+            method: 'POST', 
+            body: new FormData(form),
+            mode: 'no-cors' // Ye line page par error aane se rokegi
+        })
+        .then(() => {
+            alert('Success! Data Sheet mein chala gaya hai.');
+            btn.innerHTML = "SEND REQUEST";
+            btn.disabled = false;
+            form.reset();
+        })
+        .catch(error => {
+            alert('Error! Kuch problem hai.');
+            btn.innerHTML = "SEND REQUEST";
+            btn.disabled = false;
+        });
+    });
+</script>
+
+</body>
+</html>
